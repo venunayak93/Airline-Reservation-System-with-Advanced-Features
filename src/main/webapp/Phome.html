@@ -1,0 +1,213 @@
+<!-- <%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%> -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Passenger Dashboard</title>
+
+<!-- ✅ FONT AWESOME ICONS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ===== BACKGROUND ===== */
+body {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('Images/plane1.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(12px);
+}
+
+.navbar h2 {
+    font-weight: 500;
+}
+
+/* Nav Buttons */
+.nav-actions a {
+    text-decoration: none;
+    margin-left: 15px;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.home-btn {
+    background: #17a2b8;
+    color: white;
+}
+
+.home-btn:hover {
+    background: #117a8b;
+}
+
+.logout-btn {
+    background: #ff4d4d;
+    color: white;
+}
+
+.logout-btn:hover {
+    background: #cc0000;
+}
+
+/* ===== HERO ===== */
+.hero {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.hero h1 {
+    font-size: 32px;
+}
+
+.hero p {
+    margin-top: 10px;
+    opacity: 0.85;
+}
+
+/* ===== DASHBOARD ===== */
+.main {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.dashboard {
+    width: 90%;
+    max-width: 1000px;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+}
+
+/* Section Title */
+.dashboard h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Cards */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    padding: 30px 20px;
+    border-radius: 16px;
+    text-decoration: none;
+    color: white;
+    background: rgba(255,255,255,0.1);
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    background: linear-gradient(to right, #00c6ff, #0072ff);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+}
+
+/* Icons */
+.card i {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 13px;
+    opacity: 0.7;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<div class="navbar">
+    <h2>Airline Reservation System</h2>
+
+    <div class="nav-actions">
+        <a href="Phome.html" class="home-btn">
+            <i class="fa fa-home"></i> Home
+        </a>
+        <a href="Plogin.html" class="logout-btn">
+            <i class="fa fa-sign-out-alt"></i> Logout
+        </a>
+    </div>
+</div>
+
+<!-- ===== HERO ===== -->
+<div class="hero">
+    <h1>Welcome Passenger <i class="fa fa-plane"></i></h1>
+    <p>Search flights, book tickets, and manage your journey easily</p>
+</div>
+
+<!-- ===== DASHBOARD ===== -->
+<div class="main">
+    <div class="dashboard">
+
+        <h2>Quick Actions</h2>
+
+        <div class="card-container">
+
+            <!-- Book Flight -->
+            <a href="BookFlight.jsp" class="card">
+                <i class="fa fa-plane-departure"></i>
+                <h3>Book Flight</h3>
+                <p>Find and reserve flights instantly</p>
+            </a>
+
+            <!-- Check Availability -->
+            <a href="Available_Tickets.jsp" class="card">
+                <i class="fa fa-search"></i>
+                <h3>Check Availability</h3>
+                <p>View flights and ticket prices</p>
+            </a>
+
+            <!-- My Bookings -->
+            <a href="MyTicket.jsp" class="card">
+                <i class="fa fa-ticket-alt"></i>
+                <h3>My Bookings</h3>
+                <p>View and manage your tickets</p>
+            </a>
+
+        </div>
+
+        <div class="footer">
+            ✈️ Enjoy seamless travel booking experience
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
